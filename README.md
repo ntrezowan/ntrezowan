@@ -1,16 +1,14 @@
-## Hi there 👋
+# Rez Haque
 
-<!--
-**ntrezowan/ntrezowan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform and infrastructure engineer with 16+ years across networking, Linux and Windows systems, load balancing, and cloud. I automate and run the infrastructure that applications depend on.
 
-Here are some ideas to get you started:
+- Focus: platform engineering, SRE, F5 BIG-IP, automation
+- Stack: F5 BIG-IP, Ansible, AWS, Kubernetes, Argo CD, Helm, Prometheus, Grafana, Linux, Python, Bash
+- Site: https://ntrezowan.github.io
+- LinkedIn: https://www.linkedin.com/in/ntrezowan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What you will find here
+
+- [f5-ihealth-api](https://github.com/ntrezowan/f5-ihealth-api): a Postman collection for the F5 iHealth API. Upload a qkview, list and delete qkviews, and download diagnostics reports.
+- Workspace01 for [Firefox](https://github.com/ntrezowan/workspace01-firefox) and [Chrome](https://github.com/ntrezowan/workspace01-chrome): a browser extension that groups live tabs into named workspaces in a single window. No data leaves the browser.
+- [.claude](https://github.com/ntrezowan/.claude): my Claude Code setup, with agents, hooks, rules, and output styles.
